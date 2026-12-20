@@ -54,3 +54,17 @@ No fusiona el PR automáticamente. Un agente/mantenedor debe revisar el contenid
 ## Versionado
 
 Se utiliza SemVer. Consulta `VERSION` y `CHANGELOG.md`.
+
+## Cómo usarla (paso a paso)
+
+Esta skill es el método de trabajo del agente, no una pantalla. Los datos se ven donde tu agente te los entregue: chat, informe, planilla o panel.
+
+1. **Instalala en tu agente.** Copiá la carpeta al directorio de skills de tu agente (Muse, Codex u otro compatible con `SKILL.md`) o cloná este repositorio.
+2. **Conectá tu cuenta de Mercado Libre.** Creá tu aplicación en el portal de desarrolladores de Mercado Libre, autorizala con OAuth y guardá los tokens en un almacenamiento seguro. Nunca pegues contraseñas ni Secret Keys en el chat.
+3. **Pedile la primera auditoría.** Ejemplo: «Auditá mi tienda de Mercado Libre: ventas, visitas, conversión, reputación y publicaciones por mejorar».
+4. **Definí una meta medible.** Ejemplo: «Quiero llegar a 10 ventas este mes sin bajar el margen». La skill calcula visitas necesarias y acciones.
+5. **Recibí el informe diario.** Usá `templates/daily-report.md`: pedidos, facturación, visitas, conversión, finanzas, alertas y tres prioridades.
+6. **Aprobá cada cambio.** Precios, ofertas y publicidad se proponen primero y se ejecutan solo con tu autorización. Cada experimento queda registrado con fecha y resultado.
+7. **Actualizá el conocimiento.** Una vez por mes, revisá cambios de la documentación oficial con el monitor de fuentes y actualizá las referencias.
+
+Sin conexión a la API, la skill igual sirve como método: cargás los datos a mano o por revisión del navegador y el agente analiza con las mismas reglas. Con la API autorizada, los datos entran solos.
