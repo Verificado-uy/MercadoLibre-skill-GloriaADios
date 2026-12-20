@@ -1,0 +1,111 @@
+{
+  "verified_on": "2026-12-19",
+  "sources": [
+    {
+      "id": "ml_notifications",
+      "name": "Notificaciones oficiales",
+      "type": "official_developer_docs",
+      "url": "https://developers.mercadolibre.com.uy/es_ar/guia-para-producto/productos-recibe-notificaciones",
+      "priority": "critical",
+      "notes": "Configuración de callback, tópicos y eventos."
+    },
+    {
+      "id": "ml_quickstart",
+      "name": "Quick Start in-house",
+      "type": "official_developer_docs",
+      "url": "https://developers.mercadolibre.com.uy/productos-recibe-notificaciones/primeros-pasos-in-house",
+      "priority": "critical",
+      "notes": "OAuth, permisos, refresh token y recepción de notificaciones."
+    },
+    {
+      "id": "ml_oauth",
+      "name": "Autenticación y autorización",
+      "type": "official_developer_docs",
+      "url": "https://developers.mercadolibre.com.uy/productos-recibe-notificaciones/autenticacion-y-autorizacion",
+      "priority": "critical",
+      "notes": "OAuth y rotación de credenciales."
+    },
+    {
+      "id": "ml_orders",
+      "name": "Gestionar órdenes",
+      "type": "official_developer_docs",
+      "url": "https://developers.mercadolibre.com.uy/gestiona-ventas",
+      "priority": "high",
+      "notes": "Consulta y búsqueda de órdenes."
+    },
+    {
+      "id": "ml_visits",
+      "name": "Recurso de visitas",
+      "type": "official_developer_docs",
+      "url": "https://developers.mercadolibre.com.uy/es_ar/descarga-de-categorias/recurso-de-visitas",
+      "priority": "high",
+      "notes": "Métricas de visitas por usuario e ítem."
+    },
+    {
+      "id": "ml_notices",
+      "name": "Comunicaciones para vendedores e integradores",
+      "type": "official_developer_docs",
+      "url": "https://developers.mercadolibre.com.uy/es_ar/inmuebles-consulta-usuarios/conoce-las-novedades-que-reciben-los-vendedores",
+      "priority": "critical",
+      "notes": "Endpoint /communications/notices; requiere tokens del tipo correspondiente."
+    },
+    {
+      "id": "ml_product_ads",
+      "name": "Product Ads",
+      "type": "official_developer_docs",
+      "url": "https://developers.mercadolibre.com.uy/product-ads-para-catalogo-y-user-products-lectura",
+      "priority": "critical",
+      "notes": "Revisar endpoints y versiones actuales; endpoints legados fueron desactivados en 2026."
+    },
+    {
+      "id": "ml_promotions",
+      "name": "Gestionar promociones",
+      "type": "official_developer_docs",
+      "url": "https://developers.mercadolibre.com.uy/es_ar/central-de-promociones",
+      "priority": "high",
+      "notes": "Tipos de promoción, estados y recursos."
+    },
+    {
+      "id": "ml_seller_campaigns",
+      "name": "Campañas del vendedor",
+      "type": "official_developer_docs",
+      "url": "https://developers.mercadolibre.com.uy/es_ar/descarga-de-categorias/campanas-del-vendedor",
+      "priority": "high",
+      "notes": "Campañas propias del vendedor."
+    },
+    {
+      "id": "ml_newsroom",
+      "name": "Sala de prensa oficial de Mercado Libre",
+      "type": "official_company_news",
+      "url": "https://news.mercadolibre.com/noticias",
+      "priority": "high",
+      "notes": "Novedades, anuncios y noticias corporativas; verificar país, fecha del hecho y aplicabilidad a vendedores."
+    },
+    {
+      "id": "ml_investor_news",
+      "name": "Mercado Libre Investor Relations - News & Events",
+      "type": "official_company_news",
+      "url": "https://investor.mercadolibre.com/news-and-events",
+      "priority": "medium",
+      "notes": "Resultados, anuncios corporativos y comunicados; usar como contexto, no como fuente de políticas API."
+    }
+  ],
+  "api_only_sources": [
+    {
+      "id": "seller_notices_api",
+      "name": "Comunicaciones de vendedor",
+      "method": "GET",
+      "path": "/communications/notices",
+      "auth": "seller_access_token",
+      "notes": "Consultar con token de cada vendedor; persistir comunicaciones relevantes localmente."
+    },
+    {
+      "id": "integration_notices_api",
+      "name": "Comunicaciones de integración",
+      "method": "GET",
+      "path": "/communications/notices",
+      "auth": "application_owner_access_token",
+      "notes": "Consultar con token owner de la aplicación."
+    }
+  ]
+}

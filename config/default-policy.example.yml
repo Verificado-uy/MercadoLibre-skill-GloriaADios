@@ -1,0 +1,32 @@
+# Copy and configure this policy in the backend for each seller account.
+# Never treat this example as authorization to spend or write.
+mode: READ_ONLY
+seller_account_id: "REPLACE_WITH_INTERNAL_ACCOUNT_ID"
+
+limits:
+  currency: "REPLACE_WITH_ACCOUNT_CURRENCY"
+  daily_ad_spend_limit: 0
+  monthly_ad_spend_limit: 0
+  max_budget_increase_percent: 0
+  min_contribution_margin_percent: null
+  minimum_roas: null
+  max_discount_percent: 0
+  minimum_sale_price: null
+  allow_create_campaigns: false
+  allow_pause_campaigns: false
+  allow_edit_campaigns: false
+  allow_edit_prices: false
+  allow_edit_listings: false
+  allow_manage_promotions: false
+
+approval_required:
+  spending: true
+  price_changes: true
+  discount_changes: true
+  campaign_creation: true
+  bulk_changes: true
+  destructive_actions: true
+  actions_outside_limits: true
+
+# Authorization must be stored server-side with actor, scope, validity and audit trail.
+# API write scopes are necessary but not sufficient for business authorization.
